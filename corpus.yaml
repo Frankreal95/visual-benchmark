@@ -1,0 +1,26 @@
+samples:
+  - id: demo-report-before
+    medium: report
+    title: "Q3 SaaS 经营月报（改前 · 典型 AI 黑紫模板）"
+    path: "./examples/report_before.html"
+    notes: "暗黑紫渐变 + 右半死白 + 空壳未渲染 Canvas，用于展示硬门拦截效果"
+
+  - id: demo-report-after
+    medium: report
+    title: "Q3 SaaS 经营月报（改后 · 商业编辑风）"
+    path: "./examples/report_after.html"
+    notes: "3 秒结论头 + 全标数 SVG 图表 + WCAG AA 对比度 + 左右均衡"
+
+  - id: demo-ppt-before
+    medium: ppt
+    title: "Q3 Business Review（改前 · 10pt 彩虹密字框）"
+    path: "./examples/ppt_before.pptx"
+    font_floor_mode: "talk"
+    notes: "6 色彩虹框 + 10pt 密字，触发 talk 字号地板拦截"
+
+  - id: demo-ppt-after
+    medium: ppt
+    title: "Q3 Executive Review（改后 · 演讲级结论页）"
+    path: "./examples/ppt_after.pptx"
+    font_floor_mode: "talk"
+    notes: "118% 主视觉锚点 + 结论大标题 + 全页 >=18pt 原生可编辑"

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 Q3 SaaS 增长与渠道 ROI 经营月报（After · Demo Sample）</title>
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-2: #F5F2EB;
+      --border: #E2DDD4;
+      --ink: #0F2537;
+      --muted: #475569;
+      --accent: #0F5C52;
+      --accent-soft: #EDF6F4;
+      --pos: #166534;
+      --pos-bg: #ECFDF5;
+      --neg: #B91C1C;
+      --neg-bg: #FEF2F2;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 28px 32px 36px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+    }
+    .kicker {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--ink);
+      max-width: 980px;
+    }
+    .meta-tag {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .kpi-lbl { font-size: 13px; font-weight: 600; color: var(--muted); }
+    .kpi-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .kpi-val { font-size: 30px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .delta {
+      font-size: 13px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .delta.pos { color: var(--pos); background: var(--pos-bg); }
+    .delta.neg { color: var(--neg); background: var(--neg-bg); }
+    .kpi-note { font-size: 12px; color: var(--muted); }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 12px;
+    }
+    .panel-title { font-size: 15px; font-weight: 700; color: var(--ink); }
+    .panel-unit { font-size: 12px; color: var(--muted); }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface-2);
+    }
+    tr:last-child td { border-bottom: none; }
+    .badge-act {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .act-scale { color: var(--pos); background: var(--pos-bg); }
+    .act-hold { color: #92400E; background: #FEF3C7; }
+    .act-cut { color: var(--neg); background: var(--neg-bg); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <div>
+        <div class="kicker">2026 Q3 经营月报 · Demo Sample（虚拟演示数据）</div>
+        <h1>Q3 ARR 达 $14.8M（环比 +18.4%），自然搜索贡献 62% 新增净收入，付费社交获客成本超标需收缩</h1>
+      </div>
+      <div class="meta-tag">统计口径：2026 Q3（$USD）</div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-lbl">年度经常性收入 (ARR)</div>
+        <div class="kpi-row">
+          <span class="kpi-val">$14.8M</span>
+          <span class="delta pos">+18.4%</span>
+        </div>
+        <div class="kpi-note">提前 1 个月达成季度目标</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">净收入留存率 (NRR)</div>
+        <div class="kpi-row">
+          <span class="kpi-val">118%</span>
+          <span class="delta pos">+4.2pp</span>
+        </div>
+        <div class="kpi-note">大客增购抵消中小客流失</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">综合获客成本 (CAC)</div>
+        <div class="kpi-row">
+          <span class="kpi-val">$410</span>
+          <span class="delta pos">-9.5%</span>
+        </div>
+        <div class="kpi-note">自然流量拉低整体获客单价</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-lbl">付费社交渠道 ROI</div>
+        <div class="kpi-row">
+          <span class="kpi-val">0.8x</span>
+          <span class="delta neg">-24.0%</span>
+        </div>
+        <div class="kpi-note">已跌破 1.2x 回本红线</div>
+      </div>
+    </section>
+
+    <section class="charts-grid">
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">2026 Q1–Q3 月度新增 ARR 趋势</span>
+          <span class="panel-unit">单位：千美元 ($K) · 2026 年 1–9 月</span>
+        </div>
+        <svg viewBox="0 0 640 210" width="100%" height="210" style="display:block">
+          <line x1="36" y1="172" x2="620" y2="172" stroke="#CBD5E1" stroke-width="1.5"/>
+          <!-- 9 months bars -->
+          <g font-family="-apple-system,PingFang SC,sans-serif" font-size="11" text-anchor="middle">
+            <rect x="48" y="118" width="42" height="54" rx="4" fill="#CBD5E1"/><text x="69" y="111" fill="#475569" font-weight="700">180</text><text x="69" y="190" fill="#475569">1月</text>
+            <rect x="112" y="110" width="42" height="62" rx="4" fill="#CBD5E1"/><text x="133" y="103" fill="#475569" font-weight="700">205</text><text x="133" y="190" fill="#475569">2月</text>
+            <rect x="176" y="100" width="42" height="72" rx="4" fill="#CBD5E1"/><text x="197" y="93" fill="#475569" font-weight="700">240</text><text x="197" y="190" fill="#475569">3月</text>
+            <rect x="240" y="94" width="42" height="78" rx="4" fill="#94A3B8"/><text x="261" y="87" fill="#0F2537" font-weight="700">260</text><text x="261" y="190" fill="#475569">4月</text>
+            <rect x="304" y="85" width="42" height="87" rx="4" fill="#94A3B8"/><text x="325" y="78" fill="#0F2537" font-weight="700">290</text><text x="325" y="190" fill="#475569">5月</text>
+            <rect x="368" y="76" width="42" height="96" rx="4" fill="#94A3B8"/><text x="389" y="69" fill="#0F2537" font-weight="700">320</text><text x="389" y="190" fill="#475569">6月</text>
+            <rect x="432" y="61" width="42" height="111" rx="4" fill="#0F5C52"/><text x="453" y="54" fill="#0F5C52" font-weight="800">370</text><text x="453" y="190" fill="#0F2537" font-weight="700">7月</text>
+            <rect x="496" y="46" width="42" height="126" rx="4" fill="#0F5C52"/><text x="517" y="39" fill="#0F5C52" font-weight="800">420</text><text x="517" y="190" fill="#0F2537" font-weight="700">8月</text>
+            <rect x="560" y="28" width="42" height="144" rx="4" fill="#0F5C52"/><text x="581" y="21" fill="#0F5C52" font-weight="800">480</text><text x="581" y="190" fill="#0F2537" font-weight="700">9月</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title">2026 Q3 各获客渠道净增 ARR 占比</span>
+          <span class="panel-unit">单位：%（合计 100%）</span>
+        </div>
+        <svg viewBox="0 0 460 210" width="100%" height="210" style="display:block">
+          <g font-family="-apple-system,PingFang SC,sans-serif" font-size="13">
+            <text x="8" y="44" fill="#0F2537" font-weight="700">自然搜索</text>
+            <rect x="108" y="26" width="260" height="26" rx="6" fill="#0F5C52"/>
+            <text x="378" y="44" fill="#0F5C52" font-weight="800">62%</text>
+
+            <text x="8" y="104" fill="#0F2537" font-weight="700">老客转介绍</text>
+            <rect x="108" y="86" width="114" height="26" rx="6" fill="#475569"/>
+            <text x="232" y="104" fill="#0F2537" font-weight="800">27%</text>
+
+            <text x="8" y="164" fill="#0F2537" font-weight="700">付费社交</text>
+            <rect x="108" y="146" width="46" height="26" rx="6" fill="#B91C1C"/>
+            <text x="164" y="164" fill="#B91C1C" font-weight="800">11%</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <span class="panel-title">Q4 渠道预算调整决策表</span>
+        <span class="panel-unit">2026 Q3 实测复盘</span>
+      </div>
+      <table>
+        <thead>
+          <tr><th>获客渠道</th><th>Q3 净增占比</th><th>CAC 环比变化</th><th>通道 ROI</th><th>下季度动作</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>自然搜索 (SEO)</strong></td><td>62%</td><td><span class="delta pos">-14.2%</span></td><td>3.4x</td><td><span class="badge-act act-scale">继续扩量（+30% 内容投入）</span></td></tr>
+          <tr><td><strong>老客转介绍</strong></td><td>27%</td><td><span class="delta pos">-5.0%</span></td><td>2.6x</td><td><span class="badge-act act-hold">维持观察（上线返佣激励）</span></td></tr>
+          <tr><td><strong>付费社交广告</strong></td><td>11%</td><td><span class="delta neg">+28.5%</span></td><td>0.8x</td><td><span class="badge-act act-cut">立即止损（削减 60% 预算）</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</body>
+</html>
