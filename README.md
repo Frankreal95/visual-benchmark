@@ -98,7 +98,7 @@ python3 install.py
    打开生成的 `runs/demo/benchmark_dashboard.html`，即可看到 4 个示例样本（`report_before` / `report_after` / `ppt_before` / `ppt_after`）的真实截图与门禁对比。
 3. **开工前生成防跑偏简报（可选）**：
    ```bash
-   ./avb-check brief --medium report --goal "Q3 经营分析月报"
+   ./avb-check brief --medium report --goal "开源大模型本地推理基准评测报告"
    ```
 
 ---

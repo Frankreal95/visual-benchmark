@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 Q3 SaaS 增长与渠道 ROI 经营月报（Before）</title>
+  <title>开源大模型本地推理基准评测报告（Before · Demo Sample）</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -65,46 +65,46 @@
   <div class="container">
     <div class="hero">
       <div class="eyebrows">
-        <span class="eyebrow">✨ AI INSIGHT</span>
-        <span class="eyebrow">🚀 GROWTH ENGINE</span>
-        <span class="eyebrow">📊 Q3 METRICS</span>
+        <span class="eyebrow">✨ AI BENCHMARK</span>
+        <span class="eyebrow">🚀 LOCAL LLM</span>
+        <span class="eyebrow">📊 INFERENCE</span>
         <span class="eyebrow">🤖 AUTO REPORT</span>
         <span class="eyebrow">💡 DEMO SAMPLE</span>
       </div>
-      <h1>2026 Q3 SaaS 增长与渠道 ROI 经营月报</h1>
-      <p>全面赋能增长飞轮，实现精细化获客与高质量留存闭环（演示样板）</p>
+      <h1>开源大模型本地推理基准评测报告</h1>
+      <p>全面评估不同量化精度与上下文长度下的端侧推理性能表现（演示样板）</p>
     </div>
 
     <div class="grid">
       <div class="card">
-        <div class="card-lbl">年度经常性收入 (ARR)</div>
-        <div class="card-val">$14.8M</div>
-        <div class="card-sub">环比 +18.4%</div>
+        <div class="card-lbl">首字延迟 (TTFT)</div>
+        <div class="card-val">42 ms</div>
+        <div class="card-sub">较基线 -31.0%</div>
       </div>
       <div class="card">
-        <div class="card-lbl">净收入留存率 (NRR)</div>
-        <div class="card-val">118%</div>
-        <div class="card-sub">环比 +4.2pp</div>
+        <div class="card-lbl">生成吞吐速度</div>
+        <div class="card-val">86 tok/s</div>
+        <div class="card-sub">较基线 +24.5%</div>
       </div>
       <div class="card">
-        <div class="card-lbl">综合获客成本 (CAC)</div>
-        <div class="card-val">$410</div>
-        <div class="card-sub">环比 -9.5%</div>
+        <div class="card-lbl">峰值显存占用</div>
+        <div class="card-val">11.4 GB</div>
+        <div class="card-sub">较基线 -18.0%</div>
       </div>
       <div class="card">
-        <div class="card-lbl">付费社交渠道 ROI</div>
-        <div class="card-val">0.8x</div>
-        <div class="card-sub">环比 -24.0%</div>
+        <div class="card-lbl">32K 长上下文吞吐</div>
+        <div class="card-val">38 tok/s</div>
+        <div class="card-sub">较基线 -44.0%</div>
       </div>
     </div>
 
     <div class="chart-placeholder">
-      <h3>2026 Q1–Q3 月度新增 ARR 趋势（图表容器）</h3>
+      <h3>不同量化精度下生成吞吐速度对比（图表容器）</h3>
       <canvas id="empty-chart"></canvas>
     </div>
 
     <div class="notes">
-      总结分析：整体收入保持增长态势，自然搜索表现较好，老客转介绍持续贡献稳定流水，付费社交渠道投放效率有所下滑，建议后续持续关注各渠道投入产出比并动态优化预算分配策略，进一步提升整体商业化效率。
+      总结分析：Q4_K_M 量化在 16GB 内存设备上整体吞吐表现较好，显存占用明显下降；但当上下文窗口拉长至 32K 时，KV Cache 带宽成为主要瓶颈，建议后续针对长上下文场景开启量化缓存或分页注意力优化。
     </div>
   </div>
 </body>
